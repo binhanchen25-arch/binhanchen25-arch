@@ -1,143 +1,26 @@
-<!-- 动态打字效果 -->
-<div align="center">
-  <div>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=console.log(%22Hello%2C%20World%22);&center=true&size=27" />
-  </div>
-  <div>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=600&lines=System.out.println(%22Hello%2C%20World%22);&center=true&size=27" />
-  </div>
-</div>
+<img align="right" width="112" alt="陈彬晗的头像" src="https://github.com/binhanchen25-arch/binhanchen25-arch.github.io/blob/main/asset/%E5%A4%B4%E5%83%8F.jpg?raw=true" />
 
-<!-- 头像 -->
-<div align="center">
-<img width="120" src="https://github.com/1321928757/static-resources/blob/main/cxyduck.gif?raw=true" />
-<img  src="https://github.com/binhanchen25-arch/binhanchen25-arch.github.io/blob/main/asset/%E5%A4%B4%E5%83%8F.jpg" align="center" height="200" width="200" />
-<img width="120" src="https://github.com/1321928757/static-resources/blob/main/cxyduck.gif?raw=true" />
-</div>  
+# 陈彬晗
 
+本科就读于天津大学软件工程学院，保研至北京理工大学计算机学院，师从[张宇霞教授](https://yuxiazhang-bit.github.io/index.html)。
 
-### <div align="center">✨我是陈彬晗✨</div> 
-<br/>  
-<div align="center">🏫 本科就读于天津大学软件工程学院🏫  </div> 
-<br/>  
-<div align="center">🏫 保研至北京理工大学计算机学院 师从<a href="https://yuxiazhang-bit.github.io/index.html">张宇霞教授</a>🏫  </div> 
-<br/>  
-<div align="center">🌱目前研究方向为软件工程领域的大模型许可证合规。🌱</div>
-<br/>  
-<div align="center">🔭 酷爱编程，喜欢开发一些有趣的项目，兴趣驱动式学习🔭 </div>  
+研究方向是大模型许可证与合规。工程上主要关注 **C++ / Linux 网络编程和云基础设施**，也做 Agent 工程和开发工具，有 Java 后端开发经验。
 
-<br/>  
-<div align="center">对大模型agent方面感兴趣，有java后端开发经验，对前端中的d3.js感兴趣</div>  
-<br/>  
+[个人主页](https://binhanchen25-arch.github.io/) · [Gmail](mailto:binhanchen25@gmail.com) · [163 邮箱](mailto:binhanchen04@163.com)
 
+## 项目
 
+| 项目 | 简介 | Stars | Forks |
+| --- | --- | --- | --- |
+| [WebServe](https://github.com/binhanchen25-arch/WebServe) | C++14 / Linux HTTP 服务器。使用 epoll 管理连接，在线程池处理请求，通过 eventfd 通知事件循环写回响应，并用定时器管理空闲连接。参考 markparticle/WebServer。 | [![Stars](https://img.shields.io/github/stars/binhanchen25-arch/WebServe?style=flat-square)](https://github.com/binhanchen25-arch/WebServe/stargazers) | [![Forks](https://img.shields.io/github/forks/binhanchen25-arch/WebServe?style=flat-square)](https://github.com/binhanchen25-arch/WebServe/forks) |
+| [web-server-cpp-2026](https://github.com/binhanchen25-arch/web-server-cpp-2026) | 基于 Sylar 的 C++ 网络框架学习与复现项目，覆盖协程、线程调度、epoll I/O 管理、Socket 封装，以及 HTTP 和 WebSocket。 | [![Stars](https://img.shields.io/github/stars/binhanchen25-arch/web-server-cpp-2026?style=flat-square)](https://github.com/binhanchen25-arch/web-server-cpp-2026/stargazers) | [![Forks](https://img.shields.io/github/forks/binhanchen25-arch/web-server-cpp-2026?style=flat-square)](https://github.com/binhanchen25-arch/web-server-cpp-2026/forks) |
+| [agent_plus](https://github.com/binhanchen25-arch/agent_plus) | 基于 HelloAgents 扩展 Skills 和 Middleware，支持从 SKILL.md 加载并注册技能，以及在 Agent 执行前后接入处理逻辑。附源码解读和使用示例。 | [![Stars](https://img.shields.io/github/stars/binhanchen25-arch/agent_plus?style=flat-square)](https://github.com/binhanchen25-arch/agent_plus/stargazers) | [![Forks](https://img.shields.io/github/forks/binhanchen25-arch/agent_plus?style=flat-square)](https://github.com/binhanchen25-arch/agent_plus/forks) |
+| [agent-cli](https://github.com/binhanchen25-arch/agent-cli) | MyCLI，终端 AI 助手与 Agent SDK。支持流式对话、ReAct 工具调用、会话记忆和自定义钩子。 | [![Stars](https://img.shields.io/github/stars/binhanchen25-arch/agent-cli?style=flat-square)](https://github.com/binhanchen25-arch/agent-cli/stargazers) | [![Forks](https://img.shields.io/github/forks/binhanchen25-arch/agent-cli?style=flat-square)](https://github.com/binhanchen25-arch/agent-cli/forks) |
+| [vscode-copilot-kimi-plugin](https://github.com/binhanchen25-arch/vscode-copilot-kimi-plugin) | 为 VS Code Copilot Chat 接入 Kimi 模型，支持流式输出、请求分类和 API 密钥管理。 | [![Stars](https://img.shields.io/github/stars/binhanchen25-arch/vscode-copilot-kimi-plugin?style=flat-square)](https://github.com/binhanchen25-arch/vscode-copilot-kimi-plugin/stargazers) | [![Forks](https://img.shields.io/github/forks/binhanchen25-arch/vscode-copilot-kimi-plugin?style=flat-square)](https://github.com/binhanchen25-arch/vscode-copilot-kimi-plugin/forks) |
+| [bilivideo](https://github.com/binhanchen25-arch/bilivideo) | 基于 Spring Boot 的视频平台后端，包含视频分片上传、WebSocket 实时弹幕和基于 RocketMQ 的用户动态通知。 | [![Stars](https://img.shields.io/github/stars/binhanchen25-arch/bilivideo?style=flat-square)](https://github.com/binhanchen25-arch/bilivideo/stargazers) | [![Forks](https://img.shields.io/github/forks/binhanchen25-arch/bilivideo?style=flat-square)](https://github.com/binhanchen25-arch/bilivideo/forks) |
 
-<!-- 联系方式 -->
-## Connect with me  
-<div align="left">
-📫 How to reach me: binhanchen25@gmail.com ;binhanchen04@163.com
-<br/>  
+## 技术方向
 
-</div>  
-
-## Hi there 👋
-
-<p align="center"> 
-  <!-- <img align="center" alt="GIF" src="https://media.giphy.com/media/cIn5fTcjnKhStIeAef/giphy.gif" width="430" height="100%"> -->
-  <img align="center" alt="GIF" src="https://media.giphy.com/media/jdPMeyv9rn0hZHh8n9/giphy.gif" width="430" height="100%">
-</p>
-⏳ Year progress { ██████████████▁▁▁▁▁▁▁▁▁▁▁▁ }50.46 %
-<!-- 技能表 -->
-
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
-
-<!-- 前端技能 -->
-### Frontend  
-<div align="center">  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://vuejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/vuejs-original-wordmark.svg" alt="Vue.js" height="50" /></a>  
-</div>
-
-</td><td valign="top" width="33%">
-
-<!-- 后端技能 -->
-### Backend  
-<div align="center">  
-<a href="https://www.java.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" alt="Java" height="50" /></a>  
-<a href="https://redis.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" alt="Redis" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://www.rabbitmq.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/rabbitmq-icon.svg" alt="RabbitMQ" height="50" /></a>  
-<a href="https://docs.spring.io/spring-framework/docs/3.0.x/reference/expressions.html#:~:text=The%20SpringRedis%20Expression%20Language%20(SpEL,and%20basic%20string%20templating%20functionality." target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/springio-icon.svg" alt="Spring" height="50" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-
-
-</td><td valign="top" width="33%">
-
-<!--运维相关 -->
-### DevOps  
-<div align="center">  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
-<a href="https://kubernetes.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kubernetes-icon.svg" alt="Kubernetes" height="50" /></a>  
-<a href="https://www.nginx.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nginx-original.svg" alt="Nginx" height="50" /></a>  
-</div>
-
-</td></tr></table>  
-
-<!-- 项目介绍 -->
-## My Projects  
-<div align="center">
-
-<table>
-  <tr>
-    <th>项目名称</th>
-    <th>项目描述</th>
-    <th>Stars</th>
-    <th>Forks</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/binhanchen25-arch/agent_plus" target="_blank">🔥agent_
-    plus</a></td>
-    <td>在开源项目Hello-Agent的基础上，通过设计模式和架构优化，实现了Agent的功能增强，包括技能系统（Skills）和中间件模式，提升了Agent的扩展性和可维护性。同时做源码解读系列文档。</td>
-    <td >
-      <img width="150"  src="https://img.shields.io/github/stars/1321928757/big-market?style=social" alt="stars"/>
-    </td>
-    <td >
-      <img width="150"  src="https://img.shields.io/github/forks/1321928757/big-market?style=social" alt="stars"/>
-    </td>
-  </tr>
-   <tr>
-    <td><a href="https://github.com/binhanchen25-arch/bilivideo" target="_blank">🔥bilivideo</a></td>
-    <td>一个仿照bilibili设计的基于springboot后端应用，使用fastdfs、redis完成文件上传下载、秒传等功能，使用rocketmq、redis完成用户动态提醒，使用jwt实现用户认证，搭配mysql实现权限控制，使用websocket 完成弹幕实时推送功能</td>
-    <td>
-      <img width="150" src="https://img.shields.io/github/stars/1321928757/chatgpt-data-ddd?style=social" alt="stars"/>
-    </td>
-     <td>
-      <img width="150" src="https://img.shields.io/github/forks/1321928757/chatgpt-data-ddd?style=social" alt="stars"/>
-    </td>
-       </tr>
-  <tr>
-     <td><a href="https://github.com/binhanchen25-arch/agent-cli" target="_blank">🔥Mycli</a></td>
-    <td>终端原生 AI 助手 Agent SDK</td>
-    <td>
-      <img width="150" src="https://img.shields.io/github/stars/1321928757/chatgpt-data-ddd?style=social" alt="stars"/>
-    </td>
-     <td>
-      <img width="150" src="https://img.shields.io/github/forks/1321928757/chatgpt-data-ddd?style=social" alt="stars"/>
-    </td>
-  </tr>
-  
-  <!-- 重复以上行来添加更多项目 -->
-</table>
-
-
-
-<!-- 最后的技能长图 -->
-<!--  <img src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/icon.png" /></div>  -->
-</div>
-
+- **网络与系统** · C++、Linux、Socket、epoll、多线程与协程
+- **Agent 工程** · Python、ReAct、工具调用、Skills 和 Middleware
+- **后端与开发工具** · Java、Spring Boot、MySQL、Redis、TypeScript
