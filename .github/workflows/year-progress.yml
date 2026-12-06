@@ -1,0 +1,66 @@
+name: Update Year Progress
+
+"on":
+  schedule:
+    - cron: '17 0 * * *'
+      timezone: Asia/Shanghai
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-year-progress
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Update the year progress in README
+        run: |
+          python3 - <<'PY'
+          from datetime import date, datetime
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+
+
+          def update_progress(readme, today):
+              start = "<!-- YEAR_PROGRESS:START -->"
+              end = "<!-- YEAR_PROGRESS:END -->"
+              before, _, rest = readme.partition(start)
+              _, end_marker, after = rest.partition(end)
+              if readme.count(start) != 1 or readme.count(end) != 1 or not end_marker:
+                  raise ValueError("README must contain one ordered pair of year progress markers")
+
+              year_start = date(today.year, 1, 1)
+              next_year = date(today.year + 1, 1, 1)
+              elapsed_days = (today - year_start).days
+              year_days = (next_year - year_start).days
+              filled = 24 * elapsed_days // year_days
+              bar = "█" * filled + "▁" * (24 - filled)
+              percent = 100 * elapsed_days / year_days
+              progress = f"⏳ **{today.year} 年度进度** · `{bar}` **{percent:.1f}%**"
+              return f"{before}{start}\n{progress}\n{end}{after}"
+
+
+          if __name__ == "__main__":
+              path = Path("README.md")
+              readme = path.read_text(encoding="utf-8")
+              today = datetime.now(ZoneInfo("Asia/Shanghai")).date()
+              updated = update_progress(readme, today)
+              if updated != readme:
+                  path.write_text(updated, encoding="utf-8")
+          PY
+      - name: Commit the README update
+        run: |
+          if git diff --quiet -- README.md; then
+            exit 0
+          fi
+          git config --local user.name 'github-actions[bot]'
+          git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md
+          git commit -m 'Update year progress'
+          git push
