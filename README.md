@@ -8,6 +8,10 @@
 
 [个人主页](https://binhanchen25-arch.github.io/) · [Gmail](mailto:binhanchen25@gmail.com) · [163 邮箱](mailto:binhanchen04@163.com)
 
+<!-- YEAR_PROGRESS:START -->
+⏳ **2026 年度进度** · `██████████████████████▁▁` **92.9%**
+<!-- YEAR_PROGRESS:END -->
+
 ## 项目
 
 | 项目 | 简介 | Stars | Forks |
@@ -19,8 +23,38 @@
 | [vscode-copilot-kimi-plugin](https://github.com/binhanchen25-arch/vscode-copilot-kimi-plugin) | 为 VS Code Copilot Chat 接入 Kimi 模型，支持流式输出、请求分类和 API 密钥管理。 | [![Stars](https://img.shields.io/github/stars/binhanchen25-arch/vscode-copilot-kimi-plugin?style=flat-square)](https://github.com/binhanchen25-arch/vscode-copilot-kimi-plugin/stargazers) | [![Forks](https://img.shields.io/github/forks/binhanchen25-arch/vscode-copilot-kimi-plugin?style=flat-square)](https://github.com/binhanchen25-arch/vscode-copilot-kimi-plugin/forks) |
 | [bilivideo](https://github.com/binhanchen25-arch/bilivideo) | 基于 Spring Boot 的视频平台后端，包含视频分片上传、WebSocket 实时弹幕和基于 RocketMQ 的用户动态通知。 | [![Stars](https://img.shields.io/github/stars/binhanchen25-arch/bilivideo?style=flat-square)](https://github.com/binhanchen25-arch/bilivideo/stargazers) | [![Forks](https://img.shields.io/github/forks/binhanchen25-arch/bilivideo?style=flat-square)](https://github.com/binhanchen25-arch/bilivideo/forks) |
 
-## 技术方向
 
-- **网络与系统** · C++、Linux、Socket、epoll、多线程与协程
-- **Agent 工程** · Python、ReAct、工具调用、Skills 和 Middleware
-- **后端与开发工具** · Java、Spring Boot、MySQL、Redis、TypeScript
+## 技术栈
+
+### 前端
+
+<p>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" height="34" alt="HTML5" title="HTML5" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" height="34" alt="CSS3" title="CSS3" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" height="34" alt="JavaScript" title="JavaScript" /></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="34" alt="TypeScript" title="TypeScript" /></a>
+  <a href="https://vuejs.org/"><img src="https://profilinator.rishav.dev/skills-assets/vuejs-original-wordmark.svg" height="34" alt="Vue.js" title="Vue.js" /></a>
+</p>
+
+### 后端与 Agent
+
+<p>
+  <a href="https://www.java.com/"><img src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" height="34" alt="Java" title="Java" /></a>
+  <a href="https://spring.io/projects/spring-boot"><img src="https://profilinator.rishav.dev/skills-assets/springio-icon.svg" height="34" alt="Spring Boot" title="Spring Boot" /></a>
+  <a href="https://www.python.org/"><img src="https://profilinator.rishav.dev/skills-assets/python-original.svg" height="34" alt="Python" title="Python" /></a>
+  <a href="https://redis.io/"><img src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" height="34" alt="Redis" title="Redis" /></a>
+  <a href="https://www.rabbitmq.com/"><img src="https://profilinator.rishav.dev/skills-assets/rabbitmq-icon.svg" height="34" alt="RabbitMQ" title="RabbitMQ" /></a>
+  <a href="https://www.mysql.com/"><img src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" height="34" alt="MySQL" title="MySQL" /></a>
+</p>
+
+### 系统与运维
+
+<p>
+  <a href="https://isocpp.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="34" alt="C++" title="C++" /></a>
+  <a href="https://www.linux.org/"><img src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" height="34" alt="Linux" title="Linux" /></a>
+  <a href="https://git-scm.com/"><img src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" height="34" alt="Git" title="Git" /></a>
+  <a href="https://www.gnu.org/software/bash/"><img src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" height="34" alt="Bash" title="Bash" /></a>
+  <a href="https://www.docker.com/"><img src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" height="34" alt="Docker" title="Docker" /></a>
+  <a href="https://kubernetes.io/"><img src="https://profilinator.rishav.dev/skills-assets/kubernetes-icon.svg" height="34" alt="Kubernetes" title="Kubernetes" /></a>
+  <a href="https://www.nginx.com/"><img src="https://profilinator.rishav.dev/skills-assets/nginx-original.svg" height="34" alt="Nginx" title="Nginx" /></a>
+</p>
