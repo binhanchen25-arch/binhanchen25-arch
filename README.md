@@ -1,6 +1,6 @@
 <img align="right" width="112" alt="陈彬晗的头像" src="https://github.com/binhanchen25-arch/binhanchen25-arch.github.io/blob/main/asset/%E5%A4%B4%E5%83%8F.jpg?raw=true" />
 
-# 陈彬晗
+# cladwellchen
 
 本科就读于天津大学软件工程学院，保研至北京理工大学计算机学院，师从[张宇霞教授](https://yuxiazhang-bit.github.io/index.html)。
 
