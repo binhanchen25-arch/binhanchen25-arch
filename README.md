@@ -45,6 +45,7 @@
   <a href="https://redis.io/"><img src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" height="34" alt="Redis" title="Redis" /></a>
   <a href="https://www.rabbitmq.com/"><img src="https://profilinator.rishav.dev/skills-assets/rabbitmq-icon.svg" height="34" alt="RabbitMQ" title="RabbitMQ" /></a>
   <a href="https://www.mysql.com/"><img src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" height="34" alt="MySQL" title="MySQL" /></a>
+  <a href="https://github.com/binhanchen25-arch/agent-cli"><img src="https://api.iconify.design/lucide/wrench.svg?color=%23BE7329" height="34" alt="Tool Calling" title="Tool Calling" /></a>
 </p>
 
 ### 系统与运维
