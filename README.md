@@ -62,5 +62,5 @@
 
 ### 贡献者
 <p><a href="https://github.com/afx-team/evjs">fx-team/evjs</a> </p>
-<p><a href="[https://github.com/afx-team/evjs](https://github.com/sogou/workflow)">sogou/workflow</a> </p>
+<p><a href="https://github.com/afx-team/evjs](https://github.com/sogou/workflow">sogou/workflow</a> </p>
 
