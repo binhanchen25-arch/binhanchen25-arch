@@ -2,8 +2,7 @@
 
 # cladwellchen
 
-本科就读于天津大学软件工程学院，保研至北京理工大学计算机学院，师从[张宇霞教授](https://yuxiazhang-bit.github.io/index.html)。
-
+本科就读于天津大学软件工程学院，保研至北京理工大学计算机学院.
 研究方向是大模型许可证与合规。工程上主要关注 **C++ / Linux 网络编程、Agent 工程和开发工具、Java 后端开发**。
 
 [个人主页](https://binhanchen25-arch.github.io/) · [Gmail](mailto:binhanchen25@gmail.com) · [163 邮箱](mailto:binhanchen04@163.com)
