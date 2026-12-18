@@ -8,7 +8,7 @@
 [个人主页](https://binhanchen25-arch.github.io/) · [Gmail](mailto:binhanchen25@gmail.com) · [163 邮箱](mailto:binhanchen04@163.com)
 
 <!-- YEAR_PROGRESS:START -->
-⏳ **2026 年度进度** · `███████████████████████▁` **96.2%**
+⏳ **2026 年度进度** · `███████████████████████▁` **96.4%**
 <!-- YEAR_PROGRESS:END -->
 
 ## 项目
